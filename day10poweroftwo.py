@@ -1,0 +1,7 @@
+n = int(input("Enter a number: "))
+if n <= 0:
+    print(False)
+else:
+    while n % 2 == 0:
+        n //= 2
+    print(n == 1)
